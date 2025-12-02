@@ -1,0 +1,10 @@
+on: push
+
+jobs:
+  helloworld:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Hello World Action
+        run: echo "Hello, World!"
+      
